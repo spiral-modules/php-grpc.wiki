@@ -19,3 +19,7 @@ Features:
 - transport, message, worker error management
 - response error codes over php exceptions
 - works on Windows
+
+License:
+--------
+The MIT License (MIT). Please see [`LICENSE`](./LICENSE) for more information. By SpiralScout.
